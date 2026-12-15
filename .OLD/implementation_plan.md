@@ -66,7 +66,7 @@ Active bands (`Used=1`) are always included. Additionally, **bands with `Used=0`
 
 ## Proposed Changes
 
-### [NEW] [index.html](file:///c:/Users/plagi/Desktop/PRO-Q4/index.html)
+### [NEW] [index.html](../index.html)
 
 A single self-contained HTML file with embedded CSS and JavaScript.
 

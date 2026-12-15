@@ -1,5 +1,5 @@
 from PIL import Image
-img = Image.open(r'C:\Users\plagi\Desktop\PRO-Q4\Pro Q 4 UI Screenshot.png')
+img = Image.open(r'Pro Q 4 UI Screenshot.png')
 # Resize to make pixel access fast
 small = img.resize((256, 144), Image.NEAREST).convert('RGB')
 sw, sh = small.size
